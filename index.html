@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14251f">
+  <meta name="description" content="Khám phá những địa danh lịch sử trên đất Đồng Nai qua tư liệu, bản đồ và câu đố.">
+  <title>Khám phá lịch sử Đồng Nai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="landing" class="landing">
+    <div class="landing-grain"></div>
+    <div class="landing-content">
+      <h1>Khám phá<br><em>lịch sử Đồng Nai</em></h1>
+      <button class="start-button" id="startButton">Bắt đầu <span>↗</span></button>
+    </div>
+    <figure class="landing-map" aria-label="Hình dáng tỉnh Đồng Nai liền khối, không có đường chia địa giới bên trong">
+      <img src="assets/dong-nai-silhouette.svg" alt="Đường bao ngoài của Đồng Nai, thể hiện như một khối liền mạch không có ranh giới bên trong">
+      <figcaption><span>ĐỒNG NAI · DẤU ẤN MIỀN ĐÔNG</span><a href="https://github.com/thanglequoc/vietnamese-provinces-database" target="_blank" rel="noreferrer">Nguồn đường bao ↗</a></figcaption>
+    </figure>
+  </main>
+
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <button class="brand" id="homeButton" aria-label="Về trang đầu"><span class="brand-mark">ĐN</span><span>Đất Đồng Nai<small>HỒ SƠ ĐỊA DANH</small></span></button>
+      <nav class="main-nav" aria-label="Điều hướng"><button class="nav-link active" data-view="learn">Tìm hiểu</button><button class="nav-link" data-view="quiz">Giải đố</button></nav>
+      <div class="top-note"><span class="live-dot"></span> LỊCH SỬ TRÊN BẢN ĐỒ</div>
+    </header>
+    <section class="workspace">
+      <aside class="roster">
+        <div class="roster-heading"><p class="eyebrow">ĐỊA DANH LỊCH SỬ</p><h2>Chọn một<br><em>điểm đến</em></h2><p class="roster-intro">Chạm vào từng địa danh để mở hồ sơ và câu chuyện.</p></div>
+        <div class="roster-tools"><span>ĐỊA ĐIỂM</span><span id="placeCount">14 MỤC</span></div>
+        <div id="placeList" class="place-list"></div>
+        <div class="roster-foot"><span class="foot-mark">✳</span><span>Đồng Nai<br><small>Ghi dấu qua thời gian</small></span></div>
+      </aside>
+      <section id="content" class="content" aria-live="polite"></section>
+    </section>
+    <footer class="site-footer"><span>ĐẤT ĐỒNG NAI · HỒ SƠ LỊCH SỬ</span><span>Nội dung biên tập từ 14 tài liệu do người dùng cung cấp.</span></footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="documents.js"></script>
+  <script src="gallery.js"></script>
+  <script src="quiz-bank.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
